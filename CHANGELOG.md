@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.1.1 - 2026-12-03
+
+- ci(release): push the release commit and tag atomically; count only tags main contains (#32) (2d13ab1)
+
 ## v1.1.0 - 2026-11-22
 
 - feat(rename): ingest rename plan | apply | undo from a template (EXPERIMENTAL, ADR-015) (#31) (103fb70)
